@@ -1,0 +1,10 @@
+research_topic: Mitochondria and neuronal injury
+include_terms: [mitochondria, neuronal injury]
+synonyms:
+  mitochondria: [mitochondria, mitochondrial]
+  neuronal injury: [neuronal injury, brain injury, cerebral ischemia, neuronal ischemia, spinal cord injury]
+journals: [Nature Communications, Scientific Reports, Science Advances, Cell Reports, Autophagy, PLOS ONE, Frontiers in Neuroscience]
+max_papers: 3
+candidate_limit: 32
+relevance_threshold: 0.32
+access_mode: open_access

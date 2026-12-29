@@ -1,0 +1,3 @@
+prompt: "检索近五年线粒体动态和神经细胞应激相关的原创研究论文，优先 Nature、Cell、Science 系列，最多 30 篇。"
+journal_match_mode: strict
+include_supplementary: false

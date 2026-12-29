@@ -1,0 +1,1 @@
+"""Official literature metadata providers."""

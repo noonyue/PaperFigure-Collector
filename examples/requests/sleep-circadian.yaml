@@ -1,0 +1,7 @@
+research_topic: Sleep loss and circadian regulation
+include_terms: [sleep deprivation, circadian rhythm]
+journals: [Nature, Nature Communications, Scientific Reports, Science Advances, Cell, PNAS, eLife, PLOS Biology, PLOS ONE]
+max_papers: 4
+candidate_limit: 32
+relevance_threshold: 0.32
+access_mode: open_access

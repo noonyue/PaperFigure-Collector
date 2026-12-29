@@ -1,0 +1,15 @@
+journal_match_mode: strict
+publishers: []
+exclude_journals: []
+article_types: [research_article]
+max_papers: 30
+relevance_threshold: 0.35
+access_mode: any
+include_retracted: false
+allow_author_manuscript: false
+allow_journal_expansion: false
+figure_categories: [graphical_abstract, main, extended_data]
+include_supplementary: false
+openalex_mode: keyword
+providers: [openalex, europe_pmc, pubmed, crossref]
+candidate_limit: 80

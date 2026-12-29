@@ -16,3 +16,15 @@
 5. 增加按文献、图件和失败记录分表的 Excel 输出，以及图级版权及第三方素材标注。
 
 完整覆盖以独立目录逐项匹配为准。精确出版媒体版本以出版商的文件级证据为准。
+
+## v0.4 Phase 2B
+
+Local PDF, Office and ZIP extraction, attachment lineage, and guarded figure-caption matching are implemented. The sample report separates physical objects from independently confirmed figure identities. Expand ZIP, PPTX, cross-page panel and rights evidence before public-facing integration. Publisher credential validation and the full gallery are later work.
+
+## v0.4 Phase 2C
+
+Implemented the unified private offline gallery, native file URL launch, SHA-verified previews, rights and independent audit views, and selection metadata export. The real demo was exercised offline in Windows Edge. Publisher acquisition and public-sharing workflows remain separately authorized work.
+
+## v0.4 Phase 2D
+
+Integrated bilingual request parsing, four metadata providers, evidence-preserving deduplication, strict journal screening and the existing authorized PMC collection and offline gallery. Three real workflows exercise discovery through local figure review. Curated series membership, terminology translation and automatic independent reference coverage will require broader future evidence.

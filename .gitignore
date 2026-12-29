@@ -2,6 +2,7 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 .venv/
+.venv-pfc/
 venv/
 .env
 .env.*
@@ -10,3 +11,5 @@ collected/
 out/
 .DS_Store
 Thumbs.db
+/runs/
+/research/phase2d2/.coverage

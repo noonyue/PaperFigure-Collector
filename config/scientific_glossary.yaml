@@ -1,0 +1,46 @@
+version: "1.0.0"
+# Edit terminology here; content changes also invalidate the cache fingerprint.
+terms:
+  - {en: mitochondrial fission, zh: 线粒体分裂, domain: mitochondria}
+  - {en: mitochondrial fusion, zh: 线粒体融合, domain: mitochondria}
+  - {en: mitochondria, zh: 线粒体, domain: mitochondria}
+  - {en: mitochondrial, zh: 线粒体, domain: mitochondria}
+  - {en: endoplasmic reticulum, zh: 内质网, domain: cell_biology}
+  - {en: axonal transport, zh: 轴突运输, domain: cell_biology}
+  - {en: mitophagy, zh: 线粒体自噬, domain: cell_biology}
+  - {en: confocal microscopy, zh: 共聚焦显微成像, domain: microscopy}
+  - {en: fluorescence intensity, zh: 荧光强度, domain: image_analysis}
+  - {en: scale bar, zh: 比例尺, domain: microscopy}
+  - {en: western blot, zh: 蛋白质印迹, domain: molecular_biology}
+  - {en: immunofluorescence, zh: 免疫荧光, domain: molecular_biology}
+  - {en: tissue engineering, zh: 组织工程, domain: biomedical_engineering}
+  - {en: standard deviation, zh: 标准差, domain: statistics}
+  - {en: standard error of the mean, zh: 均值标准误, domain: statistics}
+  - {en: confidence interval, zh: 置信区间, domain: statistics}
+  - {en: segmentation, zh: 分割, domain: image_analysis}
+protected:
+  - DRP1
+  - Drp1
+  - MFN1
+  - MFN2
+  - Mfn1
+  - Mfn2
+  - OPA1
+  - MFF
+  - PINK1
+  - Parkin
+  - FMRP
+  - ATP
+  - DNA
+  - RNA
+  - DMSO
+  - rotenone
+  - paclitaxel
+  - rapamycin
+  - oligomycin
+  - antimycin A
+  - MitoTracker
+  - Homo sapiens
+  - Mus musculus
+  - Drosophila melanogaster
+  - Caenorhabditis elegans

@@ -1,0 +1,230 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.paperfigurecollector.org/v0.4.0/verification_index.schema.json",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "0.4.0"
+    },
+    "articles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "doi": {
+            "type": "string",
+            "minLength": 1
+          },
+          "revision": {
+            "$ref": "article_revision.schema.json"
+          },
+          "source": {
+            "type": "object",
+            "properties": {
+              "kind": {
+                "enum": [
+                  "publisher_figure_index",
+                  "publisher_page",
+                  "publisher_pdf"
+                ]
+              },
+              "url": {
+                "type": "string",
+                "minLength": 1
+              },
+              "checked_on": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "kind",
+              "url",
+              "checked_on"
+            ],
+            "additionalProperties": false
+          },
+          "scope": {
+            "type": "object",
+            "minProperties": 1,
+            "propertyNames": {
+              "enum": [
+                "graphical_abstract",
+                "toc_graphic",
+                "visual_abstract",
+                "main",
+                "extended_data",
+                "supplementary",
+                "unclassified"
+              ]
+            },
+            "additionalProperties": {
+              "type": "object",
+              "properties": {
+                "status": {
+                  "enum": [
+                    "complete",
+                    "partial",
+                    "confirmed_not_provided"
+                  ]
+                },
+                "locator": {
+                  "type": "string"
+                },
+                "evidence_url": {
+                  "type": "string"
+                },
+                "reason": {
+                  "anyOf": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              },
+              "required": [
+                "status",
+                "locator",
+                "evidence_url"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "categories": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "graphical_abstract",
+                "toc_graphic",
+                "visual_abstract",
+                "main",
+                "extended_data",
+                "supplementary",
+                "unclassified"
+              ]
+            }
+          },
+          "figures": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "expected_id": {
+                  "type": "string"
+                },
+                "category": {
+                  "enum": [
+                    "graphical_abstract",
+                    "toc_graphic",
+                    "visual_abstract",
+                    "main",
+                    "extended_data",
+                    "supplementary",
+                    "unclassified"
+                  ]
+                },
+                "label": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "locator": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "evidence_url": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "caption": {
+                  "anyOf": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "source_figure_id": {
+                  "anyOf": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "source_locator": {
+                  "anyOf": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "group_id": {
+                  "anyOf": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "panel_id": {
+                  "anyOf": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "attachment_id": {
+                  "anyOf": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              },
+              "required": [
+                "expected_id",
+                "category",
+                "label",
+                "locator",
+                "evidence_url"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "doi",
+          "revision",
+          "source",
+          "scope",
+          "figures"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "schema_version",
+    "articles"
+  ],
+  "additionalProperties": false
+}

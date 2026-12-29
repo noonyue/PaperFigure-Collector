@@ -541,12 +541,16 @@ def collect_publisher(s: requests.Session, doi: str, folder: Path, provider: str
 
 def run_one(s: requests.Session, identifier: str, output: Path, provider: str,
             include_supplementary: bool, email: str, *,
-            vor_index: dict[str, dict] | None = None) -> tuple[Path, dict]:
+            vor_index: dict[str, dict] | None = None,
+            reviewed_pmc: tuple[str, dict, bytes] | None = None,
+            figure_categories: set[str] | None = None) -> tuple[Path, dict]:
+    if reviewed_pmc is not None and provider != "pmc":
+        raise ValueError("A reviewed PMC record requires the PMC route")
     idn = core.normalize_identifier(identifier)
     name = core.clean_name(idn.replace("/", "_"))
     out = output / name
     selected = provider
-    pmc_record = None
+    pmc_record = reviewed_pmc
     if provider == "auto":
         # First try PMC as it supplies publisher OA data or the clearly labelled manuscript version.
         try:
@@ -557,7 +561,8 @@ def run_one(s: requests.Session, identifier: str, output: Path, provider: str,
             selected = provider_for(idn) if DOI_RE.fullmatch(idn) else "unknown"
     if selected in ("pmc", "science"):
         return core.single_article(s, idn, output, include_supplementary, None, None, email,
-                                   vor_index=vor_index, pmc_record=pmc_record)
+                                   vor_index=vor_index, pmc_record=pmc_record,
+                                   **({"figure_categories": figure_categories} if figure_categories is not None else {}))
     if selected in ("springer", "elsevier"):
         if not DOI_RE.fullmatch(idn):
             result = core.write_outputs(out, [], {"source": selected, "input": idn},

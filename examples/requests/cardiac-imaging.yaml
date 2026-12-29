@@ -1,0 +1,7 @@
+research_topic: Cardiac magnetic resonance and heart failure
+include_terms: [cardiac magnetic resonance, heart failure]
+journals: [Journal of Cardiovascular Magnetic Resonance, "JACC: Cardiovascular Imaging", ESC Heart Failure, Nature Communications, Scientific Reports, PLOS ONE]
+max_papers: 3
+candidate_limit: 32
+relevance_threshold: 0.32
+access_mode: open_access

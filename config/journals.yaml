@@ -1,0 +1,26 @@
+journals:
+  Nature: {series: Nature, issn: [0028-0836, 1476-4687]}
+  Nature Communications: {series: Nature, issn: [2041-1723]}
+  Nature Cell Biology: {series: Nature, issn: [1465-7392, 1476-4679]}
+  Nature Neuroscience: {series: Nature, issn: [1097-6256, 1546-1726]}
+  Nature Medicine: {series: Nature, issn: [1078-8956, 1546-170X]}
+  Nature Metabolism: {series: Nature, issn: [2522-5812]}
+  Nature Methods: {series: Nature, issn: [1548-7091, 1548-7105]}
+  Scientific Reports: {series: Nature, issn: [2045-2322]}
+  Cell: {series: Cell, issn: [0092-8674, 1097-4172]}
+  Cell Reports: {series: Cell, issn: [2211-1247]}
+  Cell Reports Medicine: {series: Cell, issn: [2666-3791]}
+  Cell Metabolism: {series: Cell, issn: [1550-4131, 1932-7420]}
+  Molecular Cell: {series: Cell, issn: [1097-2765, 1097-4164]}
+  Neuron: {series: Cell, issn: [0896-6273, 1097-4199]}
+  Science: {series: Science, issn: [0036-8075, 1095-9203]}
+  Science Advances: {series: Science, issn: [2375-2548]}
+  Science Translational Medicine: {series: Science, issn: [1946-6234, 1946-6242]}
+  Science Signaling: {series: Science, issn: [1945-0877, 1937-9145]}
+  PNAS: {issn: [0027-8424, 1091-6490], aliases: [Proceedings of the National Academy of Sciences, Proc Natl Acad Sci U S A]}
+  eLife: {issn: [2050-084X]}
+  PLOS Biology: {issn: [1544-9173, 1545-7885]}
+  PLOS ONE: {issn: [1932-6203]}
+  Frontiers in Neuroscience: {issn: [1662-453X]}
+  Journal of Neuroscience: {issn: [0270-6474, 1529-2401], aliases: [The Journal of Neuroscience, J Neurosci]}
+  Autophagy: {issn: [1554-8627, 1554-8635]}

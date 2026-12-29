@@ -1,0 +1,148 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BilingualText",
+  "type": "object",
+  "required": [
+    "original_text",
+    "source_language",
+    "zh_text",
+    "en_text",
+    "zh_status",
+    "en_status",
+    "translation_method",
+    "translator_or_model",
+    "glossary_version",
+    "source_sha256",
+    "translated_at",
+    "reviewed_at"
+  ],
+  "properties": {
+    "original_text": {
+      "type": "string"
+    },
+    "source_language": {
+      "enum": [
+        "zh-CN",
+        "en",
+        "mul",
+        "und"
+      ]
+    },
+    "zh_text": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "en_text": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "zh_status": {
+      "enum": [
+        "source_original",
+        "machine_translated",
+        "human_reviewed",
+        "pending",
+        "failed",
+        "not_applicable"
+      ]
+    },
+    "en_status": {
+      "enum": [
+        "source_original",
+        "machine_translated",
+        "human_reviewed",
+        "pending",
+        "failed",
+        "not_applicable"
+      ]
+    },
+    "translation_method": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "translator_or_model": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "glossary_version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "translated_at": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "reviewed_at": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "reviewer": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "issues": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "anyOf": [
+          {
+            "properties": {
+              "zh_status": {
+                "const": "human_reviewed"
+              }
+            }
+          },
+          {
+            "properties": {
+              "en_status": {
+                "const": "human_reviewed"
+              }
+            }
+          }
+        ]
+      },
+      "then": {
+        "required": [
+          "reviewer",
+          "reviewed_at"
+        ],
+        "properties": {
+          "reviewer": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reviewed_at": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  ]
+}

@@ -783,7 +783,8 @@ def write_outputs(article_dir: Path, figures: list[Figure], metadata: dict, erro
 def single_article(s: requests.Session, identifier: str | None, base_output: Path,
                    include_supplementary: bool, local_xml: Path | None, local_media: Path | None,
                    email: str = "", *, vor_index: dict[str, dict] | None = None,
-                   pmc_record: tuple[str, dict, bytes] | None = None) -> tuple[Path, dict]:
+                   pmc_record: tuple[str, dict, bytes] | None = None,
+                   figure_categories: set[str] | None = None) -> tuple[Path, dict]:
     folder_name = clean_name(local_xml.stem if local_xml else (identifier or "unknown").replace("/", "_"))
     article_dir = base_output / folder_name
     figures: list[Figure] = []
@@ -827,6 +828,10 @@ def single_article(s: requests.Session, identifier: str | None, base_output: Pat
                 ga_access = False
         figures, discovery = scan_jats(xml, include_supplementary, doi=metadata.get("doi"))
         metadata["audit_notes"] = inspect_jats_completeness(xml, figures)
+        if figure_categories is not None:
+            figures = [figure for figure in figures if figure.category in figure_categories]
+            if "graphical_abstract" not in figure_categories:
+                discovery = ga_engine.Discovery(reason="Graphical Abstract was outside the requested scope")
         if not figures:
             errors.append("No figure records found in source JATS")
         ga_report = collect_figures(

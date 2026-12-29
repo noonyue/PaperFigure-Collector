@@ -1,0 +1,17 @@
+.language-picker{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;margin:.8rem 0}
+.language-picker select{max-width:22rem;padding:.5rem;font:inherit}
+.bilingual-text{min-width:0;overflow-wrap:anywhere}
+.paper-title>.language-block,.topic-title>.language-block,.paper-title .translated-text,.topic-title .translated-text{display:block}
+.facets label{display:flex;flex-direction:column;justify-content:space-between;gap:.3rem}
+.translation-source{display:block;color:#50685e;font-size:.7rem;font-weight:400;margin:.25rem 0}
+.language-block{border-left:3px solid #7aaca0;padding:.25rem .6rem;margin:.4rem 0;font-weight:400}
+.language-block summary{cursor:pointer;font-size:.73rem;color:#466259}
+.translated-text{white-space:pre-wrap;overflow-wrap:anywhere;margin:.25rem 0;line-height:1.55}
+h1 .translated-text,h2 .translated-text{font-size:1.02em;font-weight:650}
+.bilingual-text.caption.brief{display:block;-webkit-line-clamp:unset}
+.caption.brief .translated-text{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;font-size:.86rem}
+html[data-language="zh-CN"] .language-block[data-language="en"],html[data-language="en"] .language-block[data-language="zh-CN"]{display:none}
+.language-block small{display:block;color:#826125;font-size:.75rem}
+.controls label,.metric span{overflow-wrap:anywhere}
+.report{max-width:75rem;margin:2rem auto;padding:0 1rem;font:16px/1.55 system-ui;color:#15352c;background:#f4f7f4}
+.report li{margin:.7rem 0}.report a{color:#075c50}.report section{background:white;padding:1rem;margin:1rem 0}

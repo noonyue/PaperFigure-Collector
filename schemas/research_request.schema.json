@@ -1,0 +1,188 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Normalized ResearchRequest",
+  "type": "object",
+  "properties": {
+    "research_topic": {
+      "type": "string",
+      "minLength": 1
+    },
+    "include_terms": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1,
+      "maxItems": 16
+    },
+    "exclude_terms": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "synonyms": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "date_range": {
+      "type": "object",
+      "properties": {
+        "start": {
+          "type": "string",
+          "format": "date"
+        },
+        "end": {
+          "type": "string",
+          "format": "date"
+        }
+      },
+      "required": [
+        "start",
+        "end"
+      ],
+      "additionalProperties": false
+    },
+    "journals": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "journal_match_mode": {
+      "enum": [
+        "strict",
+        "prefer"
+      ]
+    },
+    "publishers": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "article_types": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
+    },
+    "max_papers": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 500
+    },
+    "relevance_threshold": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "access_mode": {
+      "enum": [
+        "any",
+        "open_access",
+        "full_text"
+      ]
+    },
+    "include_retracted": {
+      "type": "boolean"
+    },
+    "allow_author_manuscript": {
+      "type": "boolean"
+    },
+    "figure_categories": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "graphical_abstract",
+          "toc_graphic",
+          "visual_abstract",
+          "main",
+          "extended_data",
+          "supplementary",
+          "unclassified"
+        ]
+      }
+    },
+    "include_supplementary": {
+      "type": "boolean"
+    },
+    "allow_journal_expansion": {
+      "type": "boolean"
+    },
+    "exclude_journals": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "openalex_mode": {
+      "enum": [
+        "keyword",
+        "semantic"
+      ]
+    },
+    "providers": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "enum": [
+          "openalex",
+          "europe_pmc",
+          "pubmed",
+          "crossref"
+        ]
+      }
+    },
+    "candidate_limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 1000
+    },
+    "assumptions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "required": [
+    "research_topic",
+    "include_terms",
+    "exclude_terms",
+    "synonyms",
+    "date_range",
+    "journals",
+    "journal_match_mode",
+    "publishers",
+    "article_types",
+    "max_papers",
+    "relevance_threshold",
+    "access_mode",
+    "include_retracted",
+    "allow_author_manuscript",
+    "figure_categories",
+    "include_supplementary",
+    "allow_journal_expansion",
+    "exclude_journals",
+    "openalex_mode",
+    "providers",
+    "candidate_limit",
+    "assumptions"
+  ],
+  "additionalProperties": false
+}

@@ -1,4 +1,5 @@
 {
+  "schema_version": "0.4.0",
   "articles": [
     {
       "doi": "10.1038/s41467-025-55825-x",
@@ -14,34 +15,71 @@
         {
           "category": "main",
           "label": "Fig. 1",
-          "locator": "PDF page 3"
+          "locator": "PDF page 3",
+          "expected_id": "expect:6334a7a9eac06c2d56d3535cc97daeb43f3411a46683e483e885df9910cfe821",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11739661.1/PMC11739661.1.pdf?md5=41ee68ec2513c4f9c3780cd4ac8882d4"
         },
         {
           "category": "main",
           "label": "Fig. 2",
-          "locator": "PDF page 5"
+          "locator": "PDF page 5",
+          "expected_id": "expect:544fd3df4a9b3f4b15be3791b06d226b5ac61f748c3e01d6e784e7eef6f39f22",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11739661.1/PMC11739661.1.pdf?md5=41ee68ec2513c4f9c3780cd4ac8882d4"
         },
         {
           "category": "main",
           "label": "Fig. 3",
-          "locator": "PDF page 7"
+          "locator": "PDF page 7",
+          "expected_id": "expect:6eef3b62c2525daf44c5485c21f6f4353d53debd4d5ba28fe0284f27d73e3d69",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11739661.1/PMC11739661.1.pdf?md5=41ee68ec2513c4f9c3780cd4ac8882d4"
         },
         {
           "category": "main",
           "label": "Fig. 4",
-          "locator": "PDF page 8"
+          "locator": "PDF page 8",
+          "expected_id": "expect:4387ad1e5607768d5fdfd27246f47ea9701bc015283cbbc76eeab2701f172e26",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11739661.1/PMC11739661.1.pdf?md5=41ee68ec2513c4f9c3780cd4ac8882d4"
         },
         {
           "category": "main",
           "label": "Fig. 5",
-          "locator": "PDF page 10"
+          "locator": "PDF page 10",
+          "expected_id": "expect:a28db03e20b3b57f1db215dc815e16df59e8655b7fe850438f91f580368c1140",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11739661.1/PMC11739661.1.pdf?md5=41ee68ec2513c4f9c3780cd4ac8882d4"
         },
         {
           "category": "main",
           "label": "Fig. 6",
-          "locator": "PDF page 11"
+          "locator": "PDF page 11",
+          "expected_id": "expect:94a22855809150338c95c011d4af30f2ed0582a17f04c47fce3237ef90a9d713",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11739661.1/PMC11739661.1.pdf?md5=41ee68ec2513c4f9c3780cd4ac8882d4"
         }
-      ]
+      ],
+      "revision": {
+        "revision_id": "pmc:PMC11739661.1",
+        "version_kind": "published",
+        "doi": "10.1038/s41467-025-55825-x",
+        "pmid": null,
+        "pmcid": "PMC11739661",
+        "publisher": null,
+        "journal": null,
+        "publication_date": null,
+        "source_id": "publisher_pdf",
+        "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11739661.1/PMC11739661.1.pdf?md5=41ee68ec2513c4f9c3780cd4ac8882d4",
+        "xml_sha256": null,
+        "pdf_sha256": null,
+        "observed_at": "2026-11-16",
+        "source_version": null,
+        "version_verified": true
+      },
+      "scope": {
+        "main": {
+          "status": "complete",
+          "locator": "Legacy VoR index: main scope",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11739661.1/PMC11739661.1.pdf?md5=41ee68ec2513c4f9c3780cd4ac8882d4",
+          "reason": "Carried forward from the dated independent verification index"
+        }
+      }
     },
     {
       "doi": "10.1038/s41563-025-02463-9",
@@ -58,79 +96,140 @@
         {
           "category": "main",
           "label": "Fig. 1",
-          "locator": "PDF page 2"
+          "locator": "PDF page 2",
+          "expected_id": "expect:2743885a42adc533d2a7a59b8a3fe2feca497b39316da9a72cd26e6ccac92a4a",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13046474.1/PMC13046474.1.pdf?md5=dadd0222b725d9bc08ab3a8934f449a2"
         },
         {
           "category": "main",
           "label": "Fig. 2",
-          "locator": "PDF page 4"
+          "locator": "PDF page 4",
+          "expected_id": "expect:d7e917b8936a1edd1198d569da3be0551f8c72cf7c450f93aed6dbf816b36138",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13046474.1/PMC13046474.1.pdf?md5=dadd0222b725d9bc08ab3a8934f449a2"
         },
         {
           "category": "main",
           "label": "Fig. 3",
-          "locator": "PDF page 5"
+          "locator": "PDF page 5",
+          "expected_id": "expect:0135e140eda1d8d9520c535f68dedce3c5c604e987b38dec4a4acd51382a86bf",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13046474.1/PMC13046474.1.pdf?md5=dadd0222b725d9bc08ab3a8934f449a2"
         },
         {
           "category": "main",
           "label": "Fig. 4",
-          "locator": "PDF page 6"
+          "locator": "PDF page 6",
+          "expected_id": "expect:291b61bcea9cf2bf954bb3157ffa9d9fc55d0b978c4f7341717f0f292e40dcf7",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13046474.1/PMC13046474.1.pdf?md5=dadd0222b725d9bc08ab3a8934f449a2"
         },
         {
           "category": "main",
           "label": "Fig. 5",
-          "locator": "PDF page 8"
+          "locator": "PDF page 8",
+          "expected_id": "expect:0844009eaffdcf5aebd2fe3edd4d70e9f1b3a2c0a729852949196f11bfc73808",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13046474.1/PMC13046474.1.pdf?md5=dadd0222b725d9bc08ab3a8934f449a2"
         },
         {
           "category": "main",
           "label": "Fig. 6",
-          "locator": "PDF page 9"
+          "locator": "PDF page 9",
+          "expected_id": "expect:a792b45478198e79f92019aa0814b89feab37b9c3bdfab1babe73712c5d75b3d",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13046474.1/PMC13046474.1.pdf?md5=dadd0222b725d9bc08ab3a8934f449a2"
         },
         {
           "category": "extended_data",
           "label": "Extended Data Fig. 1",
-          "locator": "PDF page 19"
+          "locator": "PDF page 19",
+          "expected_id": "expect:6aae779b957baaa770991ac9fb864b05634ccabff285188432a0c6a04bb80ba7",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13046474.1/PMC13046474.1.pdf?md5=dadd0222b725d9bc08ab3a8934f449a2"
         },
         {
           "category": "extended_data",
           "label": "Extended Data Fig. 2",
-          "locator": "PDF page 20"
+          "locator": "PDF page 20",
+          "expected_id": "expect:03c9f4a04a9beb139726db044be6e5f9b2aaa5e573e93ed6c7235d963fd00b87",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13046474.1/PMC13046474.1.pdf?md5=dadd0222b725d9bc08ab3a8934f449a2"
         },
         {
           "category": "extended_data",
           "label": "Extended Data Fig. 3",
-          "locator": "PDF page 21"
+          "locator": "PDF page 21",
+          "expected_id": "expect:1b6dfded35d15123111475b17299f879f9271c3f8c9fb657839a7d944d67945c",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13046474.1/PMC13046474.1.pdf?md5=dadd0222b725d9bc08ab3a8934f449a2"
         },
         {
           "category": "extended_data",
           "label": "Extended Data Fig. 4",
-          "locator": "PDF page 22"
+          "locator": "PDF page 22",
+          "expected_id": "expect:3c7758b07dc45c1b77e0a3746e9b27c53d41788ca5ee17e72ea3d51716531097",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13046474.1/PMC13046474.1.pdf?md5=dadd0222b725d9bc08ab3a8934f449a2"
         },
         {
           "category": "extended_data",
           "label": "Extended Data Fig. 5",
-          "locator": "PDF page 23"
+          "locator": "PDF page 23",
+          "expected_id": "expect:e8c621df595811ba98943d5fc1f1a55a12cf4032344891eeacbb55cded80a316",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13046474.1/PMC13046474.1.pdf?md5=dadd0222b725d9bc08ab3a8934f449a2"
         },
         {
           "category": "extended_data",
           "label": "Extended Data Fig. 6",
-          "locator": "PDF page 24"
+          "locator": "PDF page 24",
+          "expected_id": "expect:defe6ee18aa7e31b81804479bb50e80fcfc22ada2005603a32d940d11fe6a683",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13046474.1/PMC13046474.1.pdf?md5=dadd0222b725d9bc08ab3a8934f449a2"
         },
         {
           "category": "extended_data",
           "label": "Extended Data Fig. 7",
-          "locator": "PDF page 25"
+          "locator": "PDF page 25",
+          "expected_id": "expect:de18ff2ca435da82eaaed9d24da026816246cbd88a8b5e831594a760bc68107c",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13046474.1/PMC13046474.1.pdf?md5=dadd0222b725d9bc08ab3a8934f449a2"
         },
         {
           "category": "extended_data",
           "label": "Extended Data Fig. 8",
-          "locator": "PDF page 26"
+          "locator": "PDF page 26",
+          "expected_id": "expect:04af919b32da71be5040a479ba93056acabfc1fcf435952d64084782ef8a8443",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13046474.1/PMC13046474.1.pdf?md5=dadd0222b725d9bc08ab3a8934f449a2"
         },
         {
           "category": "extended_data",
           "label": "Extended Data Fig. 9",
-          "locator": "PDF page 28"
+          "locator": "PDF page 28",
+          "expected_id": "expect:67b32a8828c9c5bb5438e0b62c0acee22f4fb7e53e2650e18e1d7de2addd8ce6",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13046474.1/PMC13046474.1.pdf?md5=dadd0222b725d9bc08ab3a8934f449a2"
         }
-      ]
+      ],
+      "revision": {
+        "revision_id": "pmc:PMC13046474.1",
+        "version_kind": "published",
+        "doi": "10.1038/s41563-025-02463-9",
+        "pmid": null,
+        "pmcid": "PMC13046474",
+        "publisher": null,
+        "journal": null,
+        "publication_date": null,
+        "source_id": "publisher_pdf",
+        "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13046474.1/PMC13046474.1.pdf?md5=dadd0222b725d9bc08ab3a8934f449a2",
+        "xml_sha256": null,
+        "pdf_sha256": null,
+        "observed_at": "2026-11-16",
+        "source_version": null,
+        "version_verified": true
+      },
+      "scope": {
+        "main": {
+          "status": "complete",
+          "locator": "Legacy VoR index: main scope",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13046474.1/PMC13046474.1.pdf?md5=dadd0222b725d9bc08ab3a8934f449a2",
+          "reason": "Carried forward from the dated independent verification index"
+        },
+        "extended_data": {
+          "status": "complete",
+          "locator": "Legacy VoR index: extended_data scope",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13046474.1/PMC13046474.1.pdf?md5=dadd0222b725d9bc08ab3a8934f449a2",
+          "reason": "Carried forward from the dated independent verification index"
+        }
+      }
     },
     {
       "doi": "10.1038/s41586-026-10183-6",
@@ -147,49 +246,98 @@
         {
           "category": "main",
           "label": "Fig. 1",
-          "locator": "PDF page 2"
+          "locator": "PDF page 2",
+          "expected_id": "expect:f66f150ddc6c049096aad71f7412b00fc3d62035a49f11a387145f7d823c1169",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12979198.1/PMC12979198.1.pdf?md5=682706e84c891f7b4db9e873bf8ceb51"
         },
         {
           "category": "main",
           "label": "Fig. 2",
-          "locator": "PDF page 3"
+          "locator": "PDF page 3",
+          "expected_id": "expect:54239c376d6f57ac2c767181855745ce8048cd8e836e7f8646f6e877a6f33e5e",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12979198.1/PMC12979198.1.pdf?md5=682706e84c891f7b4db9e873bf8ceb51"
         },
         {
           "category": "main",
           "label": "Fig. 3",
-          "locator": "PDF page 4"
+          "locator": "PDF page 4",
+          "expected_id": "expect:e484051c9694feee096d31059fcee712498db75744da7b00bd52dc8313e0b2ec",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12979198.1/PMC12979198.1.pdf?md5=682706e84c891f7b4db9e873bf8ceb51"
         },
         {
           "category": "main",
           "label": "Fig. 4",
-          "locator": "PDF page 5"
+          "locator": "PDF page 5",
+          "expected_id": "expect:6dfd41bdf6dbd8ed7714283624a32c191f92c55a7bbdd1fe35e509bd537bb83c",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12979198.1/PMC12979198.1.pdf?md5=682706e84c891f7b4db9e873bf8ceb51"
         },
         {
           "category": "extended_data",
           "label": "Extended Data Fig. 1",
-          "locator": "PDF page 11"
+          "locator": "PDF page 11",
+          "expected_id": "expect:7e451e56e1d74c0d8f7d9d355e409ddafa536bd7cfaebdf0fcd9bf77bfc76cbf",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12979198.1/PMC12979198.1.pdf?md5=682706e84c891f7b4db9e873bf8ceb51"
         },
         {
           "category": "extended_data",
           "label": "Extended Data Fig. 2",
-          "locator": "PDF page 12"
+          "locator": "PDF page 12",
+          "expected_id": "expect:3482450fcbbe2b323a1eab2186958cd7e935b4d670a35a80c761bab065d77890",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12979198.1/PMC12979198.1.pdf?md5=682706e84c891f7b4db9e873bf8ceb51"
         },
         {
           "category": "extended_data",
           "label": "Extended Data Fig. 3",
-          "locator": "PDF page 13"
+          "locator": "PDF page 13",
+          "expected_id": "expect:08e282d26f25ba7d48a8557a4c69580d492813b033b143eb585160d2d36c0c6f",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12979198.1/PMC12979198.1.pdf?md5=682706e84c891f7b4db9e873bf8ceb51"
         },
         {
           "category": "extended_data",
           "label": "Extended Data Fig. 4",
-          "locator": "PDF page 14"
+          "locator": "PDF page 14",
+          "expected_id": "expect:1269ab27645d3244605aecba9007ad08aff9f1b4de96a879b1a27d0acf0ee9de",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12979198.1/PMC12979198.1.pdf?md5=682706e84c891f7b4db9e873bf8ceb51"
         },
         {
           "category": "extended_data",
           "label": "Extended Data Fig. 5",
-          "locator": "PDF page 15"
+          "locator": "PDF page 15",
+          "expected_id": "expect:9aee45135f8dfb285c405c7aac97a85f66d23c9fc39324e8eca20d9f0d3e5802",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12979198.1/PMC12979198.1.pdf?md5=682706e84c891f7b4db9e873bf8ceb51"
         }
-      ]
+      ],
+      "revision": {
+        "revision_id": "pmc:PMC12979198.1",
+        "version_kind": "published",
+        "doi": "10.1038/s41586-026-10183-6",
+        "pmid": null,
+        "pmcid": "PMC12979198",
+        "publisher": null,
+        "journal": null,
+        "publication_date": null,
+        "source_id": "publisher_pdf",
+        "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12979198.1/PMC12979198.1.pdf?md5=682706e84c891f7b4db9e873bf8ceb51",
+        "xml_sha256": null,
+        "pdf_sha256": null,
+        "observed_at": "2026-11-16",
+        "source_version": null,
+        "version_verified": true
+      },
+      "scope": {
+        "main": {
+          "status": "complete",
+          "locator": "Legacy VoR index: main scope",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12979198.1/PMC12979198.1.pdf?md5=682706e84c891f7b4db9e873bf8ceb51",
+          "reason": "Carried forward from the dated independent verification index"
+        },
+        "extended_data": {
+          "status": "complete",
+          "locator": "Legacy VoR index: extended_data scope",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12979198.1/PMC12979198.1.pdf?md5=682706e84c891f7b4db9e873bf8ceb51",
+          "reason": "Carried forward from the dated independent verification index"
+        }
+      }
     },
     {
       "doi": "10.1016/j.celrep.2022.110667",
@@ -206,39 +354,84 @@
         {
           "category": "main",
           "label": "Fig. 1",
-          "locator": "Article figure caption"
+          "locator": "Article figure caption",
+          "expected_id": "expect:1969da4bf2f67dc195df91556fe8eb33d4bb43457190c4707d0627513364a789",
+          "evidence_url": "https://www.sciencedirect.com/science/article/pii/S2211124722004193"
         },
         {
           "category": "main",
           "label": "Fig. 2",
-          "locator": "Article figure caption"
+          "locator": "Article figure caption",
+          "expected_id": "expect:3dd5fe3fc0f9dc7bfb526950e8ebe9125dc5389d034ade784a617055a8db6b27",
+          "evidence_url": "https://www.sciencedirect.com/science/article/pii/S2211124722004193"
         },
         {
           "category": "main",
           "label": "Fig. 3",
-          "locator": "Article figure caption"
+          "locator": "Article figure caption",
+          "expected_id": "expect:18af7b6b3473370fe2de40df4613e3fa27dd259ade9788b8500af0a263a33588",
+          "evidence_url": "https://www.sciencedirect.com/science/article/pii/S2211124722004193"
         },
         {
           "category": "main",
           "label": "Fig. 4",
-          "locator": "Article figure caption"
+          "locator": "Article figure caption",
+          "expected_id": "expect:fffc53e7fc574347c77b3b7e54dc5cd2be32a69df5c4ef3ad269b4c1617371b8",
+          "evidence_url": "https://www.sciencedirect.com/science/article/pii/S2211124722004193"
         },
         {
           "category": "main",
           "label": "Fig. 5",
-          "locator": "Article figure caption"
+          "locator": "Article figure caption",
+          "expected_id": "expect:4d4e370071537245700143e6f5010d091f0af56f5d246118f0ebebd1e80b6301",
+          "evidence_url": "https://www.sciencedirect.com/science/article/pii/S2211124722004193"
         },
         {
           "category": "main",
           "label": "Fig. 6",
-          "locator": "Article figure caption"
+          "locator": "Article figure caption",
+          "expected_id": "expect:4d9008b23687b8813ac49a96675fc317e3c1cdae5df638910600011a0feb396a",
+          "evidence_url": "https://www.sciencedirect.com/science/article/pii/S2211124722004193"
         },
         {
           "category": "graphical_abstract",
           "label": "Graphical Abstract",
-          "locator": "Graphical abstract section"
+          "locator": "Graphical abstract section",
+          "expected_id": "expect:d03de8b561ce56fc42bd6fb319355e059f841d9b14b29499db840d1a650697ac",
+          "evidence_url": "https://www.sciencedirect.com/science/article/pii/S2211124722004193"
         }
-      ]
+      ],
+      "revision": {
+        "revision_id": "independent:8be4b5240f8706af20c79d131ce70c526d8bb5920bf96b3358d2dca43a47338b",
+        "version_kind": "published",
+        "doi": "10.1016/j.celrep.2022.110667",
+        "pmid": null,
+        "pmcid": null,
+        "publisher": null,
+        "journal": null,
+        "publication_date": null,
+        "source_id": "publisher_page",
+        "source_url": "https://www.sciencedirect.com/science/article/pii/S2211124722004193",
+        "xml_sha256": null,
+        "pdf_sha256": null,
+        "observed_at": "2026-11-16",
+        "source_version": null,
+        "version_verified": false
+      },
+      "scope": {
+        "main": {
+          "status": "complete",
+          "locator": "Legacy VoR index: main scope",
+          "evidence_url": "https://www.sciencedirect.com/science/article/pii/S2211124722004193",
+          "reason": "Carried forward from the dated independent verification index"
+        },
+        "graphical_abstract": {
+          "status": "complete",
+          "locator": "Legacy VoR index: graphical_abstract scope",
+          "evidence_url": "https://www.sciencedirect.com/science/article/pii/S2211124722004193",
+          "reason": "Carried forward from the dated independent verification index"
+        }
+      }
     },
     {
       "doi": "10.1016/j.celrep.2023.113057",
@@ -255,45 +448,91 @@
         {
           "category": "main",
           "label": "Fig. 1",
-          "locator": "Article figure caption"
+          "locator": "Article figure caption",
+          "expected_id": "expect:4f04c07677e4346fe6e66f4e79a0f98b0320edcb916e775b54840f8f422cbd0f",
+          "evidence_url": "https://www.sciencedirect.com/science/article/pii/S2211124723010689"
         },
         {
           "category": "main",
           "label": "Fig. 2",
           "locator": "Publisher PDF page 4",
-          "evidence_url": "https://www.researchgate.net/publication/373595698_Cerebellar_interneurons_control_fear_memory_consolidation_via_learning-induced_HCN_plasticity"
+          "evidence_url": "https://www.researchgate.net/publication/373595698_Cerebellar_interneurons_control_fear_memory_consolidation_via_learning-induced_HCN_plasticity",
+          "expected_id": "expect:901fc9c48ec63398e9a005735325c76589257223b18a078bffcce79c182fbd3a"
         },
         {
           "category": "main",
           "label": "Fig. 3",
-          "locator": "Article figure caption"
+          "locator": "Article figure caption",
+          "expected_id": "expect:40b2480531465487b7d6f46e0a6afff006d6a004e4647d535b28a75c41f47431",
+          "evidence_url": "https://www.sciencedirect.com/science/article/pii/S2211124723010689"
         },
         {
           "category": "main",
           "label": "Fig. 4",
-          "locator": "Article figure caption"
+          "locator": "Article figure caption",
+          "expected_id": "expect:8715f08a23776ef7eda32ed82854113b017e60d55081c485b25bb62c7b4488b1",
+          "evidence_url": "https://www.sciencedirect.com/science/article/pii/S2211124723010689"
         },
         {
           "category": "main",
           "label": "Fig. 5",
-          "locator": "Article figure caption"
+          "locator": "Article figure caption",
+          "expected_id": "expect:39757010bbca23abf358a00838f6052366c43d328336654c7a0c812e325a50a0",
+          "evidence_url": "https://www.sciencedirect.com/science/article/pii/S2211124723010689"
         },
         {
           "category": "main",
           "label": "Fig. 6",
-          "locator": "Article figure caption"
+          "locator": "Article figure caption",
+          "expected_id": "expect:da9c3ad3354181d1a439794ee39ffa091966fd828ed13267dd4a9d52cb8875bc",
+          "evidence_url": "https://www.sciencedirect.com/science/article/pii/S2211124723010689"
         },
         {
           "category": "main",
           "label": "Fig. 7",
-          "locator": "Article figure caption"
+          "locator": "Article figure caption",
+          "expected_id": "expect:c8797d2b850b5571ccc8a177a696548e262c9a7a2af2081f73faa2cbb17485d3",
+          "evidence_url": "https://www.sciencedirect.com/science/article/pii/S2211124723010689"
         },
         {
           "category": "graphical_abstract",
           "label": "Graphical Abstract",
-          "locator": "Graphical abstract section"
+          "locator": "Graphical abstract section",
+          "expected_id": "expect:33d9cfbe0595b830e093e485e6f2e24e0f8ba26de7e3566737f1f4c00f8b82de",
+          "evidence_url": "https://www.sciencedirect.com/science/article/pii/S2211124723010689"
         }
-      ]
+      ],
+      "revision": {
+        "revision_id": "independent:406890e5d31f9f75f6fa7e37ad090608f734b8ca5d2fc0db0ccef4c9889aadab",
+        "version_kind": "published",
+        "doi": "10.1016/j.celrep.2023.113057",
+        "pmid": null,
+        "pmcid": null,
+        "publisher": null,
+        "journal": null,
+        "publication_date": null,
+        "source_id": "publisher_page",
+        "source_url": "https://www.sciencedirect.com/science/article/pii/S2211124723010689",
+        "xml_sha256": null,
+        "pdf_sha256": null,
+        "observed_at": "2026-11-16",
+        "source_version": null,
+        "version_verified": false
+      },
+      "scope": {
+        "main": {
+          "status": "complete",
+          "locator": "Legacy VoR index: main scope",
+          "evidence_url": "https://www.sciencedirect.com/science/article/pii/S2211124723010689",
+          "reason": "Carried forward from the dated independent verification index"
+        },
+        "graphical_abstract": {
+          "status": "complete",
+          "locator": "Legacy VoR index: graphical_abstract scope",
+          "evidence_url": "https://www.sciencedirect.com/science/article/pii/S2211124723010689",
+          "reason": "Carried forward from the dated independent verification index"
+        }
+      }
     },
     {
       "doi": "10.1016/j.celrep.2024.114504",
@@ -310,29 +549,70 @@
         {
           "category": "main",
           "label": "Fig. 1",
-          "locator": "Article figure caption"
+          "locator": "Article figure caption",
+          "expected_id": "expect:62bed0d23dd0417e13bd9c4f0a8b6035207fb728696d9c4971bdcea819acd8ea",
+          "evidence_url": "https://www.sciencedirect.com/science/article/pii/S2211124724008337"
         },
         {
           "category": "main",
           "label": "Fig. 2",
-          "locator": "Article figure caption"
+          "locator": "Article figure caption",
+          "expected_id": "expect:3a8bbafd869c61feeb9bcbf3e9ccea1143750dc0208cbff3dc8e1079f29a6350",
+          "evidence_url": "https://www.sciencedirect.com/science/article/pii/S2211124724008337"
         },
         {
           "category": "main",
           "label": "Fig. 3",
-          "locator": "Article figure caption"
+          "locator": "Article figure caption",
+          "expected_id": "expect:c82bb94314d9421e33fded62d7b1e35c32a7bcd0a695d8087ad7379a45206200",
+          "evidence_url": "https://www.sciencedirect.com/science/article/pii/S2211124724008337"
         },
         {
           "category": "main",
           "label": "Fig. 4",
-          "locator": "Article figure caption"
+          "locator": "Article figure caption",
+          "expected_id": "expect:ab85cac19fca51452a5fa07916c044bc9b3079c48be9cdfc6e3a17e93a42ccfc",
+          "evidence_url": "https://www.sciencedirect.com/science/article/pii/S2211124724008337"
         },
         {
           "category": "graphical_abstract",
           "label": "Graphical Abstract",
-          "locator": "Acknowledgments"
+          "locator": "Acknowledgments",
+          "expected_id": "expect:0d36f3618a633a02cf772d43ea3ec721c18110a899ef9419a1a98fc1cf00b739",
+          "evidence_url": "https://www.sciencedirect.com/science/article/pii/S2211124724008337"
         }
-      ]
+      ],
+      "revision": {
+        "revision_id": "independent:b47d7a53afb73305d1efff8b7eb489d7e525e8027dd0608b389046d2d9973109",
+        "version_kind": "published",
+        "doi": "10.1016/j.celrep.2024.114504",
+        "pmid": null,
+        "pmcid": null,
+        "publisher": null,
+        "journal": null,
+        "publication_date": null,
+        "source_id": "publisher_page",
+        "source_url": "https://www.sciencedirect.com/science/article/pii/S2211124724008337",
+        "xml_sha256": null,
+        "pdf_sha256": null,
+        "observed_at": "2026-11-16",
+        "source_version": null,
+        "version_verified": false
+      },
+      "scope": {
+        "main": {
+          "status": "complete",
+          "locator": "Legacy VoR index: main scope",
+          "evidence_url": "https://www.sciencedirect.com/science/article/pii/S2211124724008337",
+          "reason": "Carried forward from the dated independent verification index"
+        },
+        "graphical_abstract": {
+          "status": "complete",
+          "locator": "Legacy VoR index: graphical_abstract scope",
+          "evidence_url": "https://www.sciencedirect.com/science/article/pii/S2211124724008337",
+          "reason": "Carried forward from the dated independent verification index"
+        }
+      }
     },
     {
       "doi": "10.1126/sciadv.abn1832",
@@ -348,39 +628,78 @@
         {
           "category": "main",
           "label": "Fig. 1",
-          "locator": "PDF page 2"
+          "locator": "PDF page 2",
+          "expected_id": "expect:e09c102de69b2d579e04ba250e18fb3edf189799ea8f9ae4da5b113b9e9fe90d",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9166400.1/PMC9166400.1.pdf?md5=878fd4bc9282a6495952bfa4b23a9fb0"
         },
         {
           "category": "main",
           "label": "Fig. 2",
-          "locator": "PDF page 3"
+          "locator": "PDF page 3",
+          "expected_id": "expect:9b22274dd57bf6654aef2bb07e944286d6ceca57bcf685552de5eb60a3a2b61a",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9166400.1/PMC9166400.1.pdf?md5=878fd4bc9282a6495952bfa4b23a9fb0"
         },
         {
           "category": "main",
           "label": "Fig. 3",
-          "locator": "PDF page 4"
+          "locator": "PDF page 4",
+          "expected_id": "expect:9bc41bef11b58ae00615b1548d3ab8ddadb104e612ba3307438f9655fe593ac5",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9166400.1/PMC9166400.1.pdf?md5=878fd4bc9282a6495952bfa4b23a9fb0"
         },
         {
           "category": "main",
           "label": "Fig. 4",
-          "locator": "PDF page 5"
+          "locator": "PDF page 5",
+          "expected_id": "expect:2cc85f633208ef41633ddfd2fdd77feed6c1c082ceef475860a23c1aa0a342dc",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9166400.1/PMC9166400.1.pdf?md5=878fd4bc9282a6495952bfa4b23a9fb0"
         },
         {
           "category": "main",
           "label": "Fig. 5",
-          "locator": "PDF page 6"
+          "locator": "PDF page 6",
+          "expected_id": "expect:9df071d7b79241a23721913646bac6e16492d758e537a0aada35c378081937d3",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9166400.1/PMC9166400.1.pdf?md5=878fd4bc9282a6495952bfa4b23a9fb0"
         },
         {
           "category": "main",
           "label": "Fig. 6",
-          "locator": "PDF page 7"
+          "locator": "PDF page 7",
+          "expected_id": "expect:a13e805ea7871fb5a99a433fead20bd55c6d6b27627edd977d9090f07b2c7eb5",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9166400.1/PMC9166400.1.pdf?md5=878fd4bc9282a6495952bfa4b23a9fb0"
         },
         {
           "category": "main",
           "label": "Fig. 7",
-          "locator": "PDF page 8"
+          "locator": "PDF page 8",
+          "expected_id": "expect:9b7686d5aae64d4f3e878edcf16971171a03499028e32f2e014d5d058f9ffd8a",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9166400.1/PMC9166400.1.pdf?md5=878fd4bc9282a6495952bfa4b23a9fb0"
         }
-      ]
+      ],
+      "revision": {
+        "revision_id": "pmc:PMC9166400.1",
+        "version_kind": "published",
+        "doi": "10.1126/sciadv.abn1832",
+        "pmid": null,
+        "pmcid": "PMC9166400",
+        "publisher": null,
+        "journal": null,
+        "publication_date": null,
+        "source_id": "publisher_pdf",
+        "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9166400.1/PMC9166400.1.pdf?md5=878fd4bc9282a6495952bfa4b23a9fb0",
+        "xml_sha256": null,
+        "pdf_sha256": null,
+        "observed_at": "2026-11-16",
+        "source_version": null,
+        "version_verified": true
+      },
+      "scope": {
+        "main": {
+          "status": "complete",
+          "locator": "Legacy VoR index: main scope",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9166400.1/PMC9166400.1.pdf?md5=878fd4bc9282a6495952bfa4b23a9fb0",
+          "reason": "Carried forward from the dated independent verification index"
+        }
+      }
     },
     {
       "doi": "10.1126/sciadv.adg4561",
@@ -396,29 +715,64 @@
         {
           "category": "main",
           "label": "Fig. 1",
-          "locator": "PDF page 2"
+          "locator": "PDF page 2",
+          "expected_id": "expect:581ab7f64238b26eebf305dcfbb75f5d50f0693c5f23a9b04eebe62bb3db0f9c",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10208582.1/PMC10208582.1.pdf?md5=c1586af8e6cea53f1cd862dfadf5bcb9"
         },
         {
           "category": "main",
           "label": "Fig. 2",
-          "locator": "PDF page 4"
+          "locator": "PDF page 4",
+          "expected_id": "expect:8281e2923218e6919259896fc0cffbda810bf54414ad1485ea0c5c7f69ae8c13",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10208582.1/PMC10208582.1.pdf?md5=c1586af8e6cea53f1cd862dfadf5bcb9"
         },
         {
           "category": "main",
           "label": "Fig. 3",
-          "locator": "PDF page 5"
+          "locator": "PDF page 5",
+          "expected_id": "expect:13f7ece1f5a3a31c6950af02a8f32fde8dcf393199eed13c477bde8b7b5c245d",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10208582.1/PMC10208582.1.pdf?md5=c1586af8e6cea53f1cd862dfadf5bcb9"
         },
         {
           "category": "main",
           "label": "Fig. 4",
-          "locator": "PDF page 6"
+          "locator": "PDF page 6",
+          "expected_id": "expect:c23ea5925242e125a9ccbdb212b3bbfcbb8c3ff833f0e122120ed4d5e1588f34",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10208582.1/PMC10208582.1.pdf?md5=c1586af8e6cea53f1cd862dfadf5bcb9"
         },
         {
           "category": "main",
           "label": "Fig. 5",
-          "locator": "PDF page 6"
+          "locator": "PDF page 6",
+          "expected_id": "expect:d87fe3017cc267b0af4c9eae8b6b2dac5297ea6a442bf42ec5170258cf6aa6f7",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10208582.1/PMC10208582.1.pdf?md5=c1586af8e6cea53f1cd862dfadf5bcb9"
         }
-      ]
+      ],
+      "revision": {
+        "revision_id": "pmc:PMC10208582.1",
+        "version_kind": "published",
+        "doi": "10.1126/sciadv.adg4561",
+        "pmid": null,
+        "pmcid": "PMC10208582",
+        "publisher": null,
+        "journal": null,
+        "publication_date": null,
+        "source_id": "publisher_pdf",
+        "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10208582.1/PMC10208582.1.pdf?md5=c1586af8e6cea53f1cd862dfadf5bcb9",
+        "xml_sha256": null,
+        "pdf_sha256": null,
+        "observed_at": "2026-11-16",
+        "source_version": null,
+        "version_verified": true
+      },
+      "scope": {
+        "main": {
+          "status": "complete",
+          "locator": "Legacy VoR index: main scope",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10208582.1/PMC10208582.1.pdf?md5=c1586af8e6cea53f1cd862dfadf5bcb9",
+          "reason": "Carried forward from the dated independent verification index"
+        }
+      }
     },
     {
       "doi": "10.1126/sciadv.adn9188",
@@ -434,49 +788,92 @@
         {
           "category": "main",
           "label": "Fig. 1",
-          "locator": "PDF page 2"
+          "locator": "PDF page 2",
+          "expected_id": "expect:5351fd9d1301557226617eeaf418726bfdd7a14391ca77ed0a118d8b72df5f29",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11290488.1/PMC11290488.1.pdf?md5=a06a94b37412bb03d086436893580ead"
         },
         {
           "category": "main",
           "label": "Fig. 2",
-          "locator": "PDF page 3"
+          "locator": "PDF page 3",
+          "expected_id": "expect:4bcb974c97e2593a2e7dc9ec6ccf4c4f3a7f135e9c39e9d434d1d923f2539190",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11290488.1/PMC11290488.1.pdf?md5=a06a94b37412bb03d086436893580ead"
         },
         {
           "category": "main",
           "label": "Fig. 3",
-          "locator": "PDF page 3"
+          "locator": "PDF page 3",
+          "expected_id": "expect:87e177d73bd10a2705cf347e4138d6d0ce23397f13ca67a2374fa3e98af6e673",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11290488.1/PMC11290488.1.pdf?md5=a06a94b37412bb03d086436893580ead"
         },
         {
           "category": "main",
           "label": "Fig. 4",
-          "locator": "PDF page 4"
+          "locator": "PDF page 4",
+          "expected_id": "expect:39e5436c3235a3547eb991d7642a9e1dbb549290d19f6c443d8dbe9c4a7db20a",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11290488.1/PMC11290488.1.pdf?md5=a06a94b37412bb03d086436893580ead"
         },
         {
           "category": "main",
           "label": "Fig. 5",
-          "locator": "PDF page 5"
+          "locator": "PDF page 5",
+          "expected_id": "expect:4f5efca447f00723a76ff5e9645b02afaa61d3a86481f4e141778722e11093bd",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11290488.1/PMC11290488.1.pdf?md5=a06a94b37412bb03d086436893580ead"
         },
         {
           "category": "main",
           "label": "Fig. 6",
-          "locator": "PDF page 5"
+          "locator": "PDF page 5",
+          "expected_id": "expect:848c973d6133737788ba9de3c372b843541936c6d0df3e014408d1492500cf31",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11290488.1/PMC11290488.1.pdf?md5=a06a94b37412bb03d086436893580ead"
         },
         {
           "category": "main",
           "label": "Fig. 7",
-          "locator": "PDF page 6"
+          "locator": "PDF page 6",
+          "expected_id": "expect:614c1f71cbc33bdf52d7743e0a23834abddb7397941348352ba14d28a68182b1",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11290488.1/PMC11290488.1.pdf?md5=a06a94b37412bb03d086436893580ead"
         },
         {
           "category": "main",
           "label": "Fig. 8",
-          "locator": "PDF page 7"
+          "locator": "PDF page 7",
+          "expected_id": "expect:928f6fb285103c50cb033a20c948568bc97464838d27b55c2ede8777a2b6adc8",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11290488.1/PMC11290488.1.pdf?md5=a06a94b37412bb03d086436893580ead"
         },
         {
           "category": "main",
           "label": "Fig. 9",
-          "locator": "PDF page 8"
+          "locator": "PDF page 8",
+          "expected_id": "expect:5f056543ae7ac66383707032169ede66ebd3b2572e75c9365b00b98a333e4b4e",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11290488.1/PMC11290488.1.pdf?md5=a06a94b37412bb03d086436893580ead"
         }
-      ]
+      ],
+      "revision": {
+        "revision_id": "pmc:PMC11290488.1",
+        "version_kind": "published",
+        "doi": "10.1126/sciadv.adn9188",
+        "pmid": null,
+        "pmcid": "PMC11290488",
+        "publisher": null,
+        "journal": null,
+        "publication_date": null,
+        "source_id": "publisher_pdf",
+        "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11290488.1/PMC11290488.1.pdf?md5=a06a94b37412bb03d086436893580ead",
+        "xml_sha256": null,
+        "pdf_sha256": null,
+        "observed_at": "2026-11-16",
+        "source_version": null,
+        "version_verified": true
+      },
+      "scope": {
+        "main": {
+          "status": "complete",
+          "locator": "Legacy VoR index: main scope",
+          "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11290488.1/PMC11290488.1.pdf?md5=a06a94b37412bb03d086436893580ead",
+          "reason": "Carried forward from the dated independent verification index"
+        }
+      }
     }
   ]
 }

@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.paperfigurecollector.org/v0.4.0/inventory.schema.json",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "0.4.0"
+    },
+    "revision": {
+      "$ref": "article_revision.schema.json"
+    },
+    "figures": {
+      "type": "array",
+      "items": {
+        "$ref": "figure_record.schema.json"
+      }
+    },
+    "assets": {
+      "type": "array",
+      "items": {
+        "$ref": "asset_rendition.schema.json"
+      }
+    },
+    "attachments": {
+      "type": "array",
+      "items": {
+        "$ref": "attachment_record.schema.json"
+      }
+    },
+    "rights": {
+      "type": "array",
+      "items": {
+        "$ref": "rights_decision.schema.json"
+      }
+    },
+    "content_groups": {
+      "type": "object",
+      "propertyNames": {
+        "pattern": "^[0-9a-f]{64}$"
+      },
+      "additionalProperties": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "migration": {
+      "type": "object",
+      "properties": {
+        "source_filename": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_sha256": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[A-Fa-f0-9]{64}$"
+        }
+      },
+      "required": [
+        "source_filename",
+        "source_sha256"
+      ],
+      "additionalProperties": false
+    },
+    "legacy_manifest": {
+      "type": "object"
+    },
+    "extraction_run": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "schema_version",
+    "revision",
+    "figures",
+    "assets",
+    "attachments",
+    "rights",
+    "content_groups"
+  ],
+  "additionalProperties": false
+}

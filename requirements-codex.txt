@@ -1,0 +1,3 @@
+-r requirements-gallery-check.txt
+figure-extractor @ git+https://github.com/Sunrich-HT/figure-extractor.git@773d241d930f0c28d009b6444577af3f0fc2a495
+paperfig @ git+https://github.com/Yun532/paper_figure_extractor.git@b67e27d992d74016c7388924aa28359566c84772#subdirectory=tools/paperfig

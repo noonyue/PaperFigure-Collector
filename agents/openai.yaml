@@ -1,0 +1,4 @@
+interface:
+  display_name: "文献图库助手"
+  short_description: "提取与核对论文图件、图注和来源，按需建立可检索的中英双语离线图库"
+  default_prompt: "使用 $paper-figure-collector 收集这些论文中的结果图和图形摘要，同时保留图号、图注、DOI 及原文定位。"

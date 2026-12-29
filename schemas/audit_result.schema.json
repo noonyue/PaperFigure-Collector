@@ -1,0 +1,1182 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.paperfigurecollector.org/v0.4.0/audit_result.schema.json",
+  "type": "object",
+  "properties": {
+    "doi": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "revision_id": {
+      "type": "string"
+    },
+    "observed_revision_id": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "matched",
+        "missing_record",
+        "missing_asset",
+        "ambiguous",
+        "extra_record",
+        "caption_mismatch",
+        "version_mismatch",
+        "needs_review",
+        "not_checked"
+      ]
+    },
+    "counts": {
+      "type": "object",
+      "properties": {
+        "expected_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "matched_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "verified_asset_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "missing_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "extra_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "ambiguous_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "caption_mismatch_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "version_mismatch_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "rights_unknown_count": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "expected_count",
+        "matched_count",
+        "verified_asset_count",
+        "missing_count",
+        "extra_count",
+        "ambiguous_count",
+        "caption_mismatch_count",
+        "version_mismatch_count",
+        "rights_unknown_count"
+      ],
+      "additionalProperties": false
+    },
+    "categories": {
+      "type": "object",
+      "properties": {
+        "graphical_abstract": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "enum": [
+                "matched",
+                "missing_record",
+                "missing_asset",
+                "ambiguous",
+                "extra_record",
+                "caption_mismatch",
+                "version_mismatch",
+                "needs_review",
+                "not_checked",
+                "confirmed_not_provided"
+              ]
+            },
+            "scope": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "status": {
+                      "enum": [
+                        "complete",
+                        "partial",
+                        "confirmed_not_provided"
+                      ]
+                    },
+                    "locator": {
+                      "type": "string"
+                    },
+                    "evidence_url": {
+                      "type": "string"
+                    },
+                    "reason": {
+                      "anyOf": [
+                        {
+                          "type": "string"
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    }
+                  },
+                  "required": [
+                    "status",
+                    "locator",
+                    "evidence_url"
+                  ],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "expected_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "matched_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "verified_asset_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "missing_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "extra_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "ambiguous_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "caption_mismatch_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "version_mismatch_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "rights_unknown_count": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "status",
+            "scope",
+            "expected_count",
+            "matched_count",
+            "verified_asset_count",
+            "missing_count",
+            "extra_count",
+            "ambiguous_count",
+            "caption_mismatch_count",
+            "version_mismatch_count",
+            "rights_unknown_count"
+          ],
+          "additionalProperties": false
+        },
+        "toc_graphic": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "enum": [
+                "matched",
+                "missing_record",
+                "missing_asset",
+                "ambiguous",
+                "extra_record",
+                "caption_mismatch",
+                "version_mismatch",
+                "needs_review",
+                "not_checked",
+                "confirmed_not_provided"
+              ]
+            },
+            "scope": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "status": {
+                      "enum": [
+                        "complete",
+                        "partial",
+                        "confirmed_not_provided"
+                      ]
+                    },
+                    "locator": {
+                      "type": "string"
+                    },
+                    "evidence_url": {
+                      "type": "string"
+                    },
+                    "reason": {
+                      "anyOf": [
+                        {
+                          "type": "string"
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    }
+                  },
+                  "required": [
+                    "status",
+                    "locator",
+                    "evidence_url"
+                  ],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "expected_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "matched_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "verified_asset_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "missing_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "extra_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "ambiguous_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "caption_mismatch_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "version_mismatch_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "rights_unknown_count": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "status",
+            "scope",
+            "expected_count",
+            "matched_count",
+            "verified_asset_count",
+            "missing_count",
+            "extra_count",
+            "ambiguous_count",
+            "caption_mismatch_count",
+            "version_mismatch_count",
+            "rights_unknown_count"
+          ],
+          "additionalProperties": false
+        },
+        "visual_abstract": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "enum": [
+                "matched",
+                "missing_record",
+                "missing_asset",
+                "ambiguous",
+                "extra_record",
+                "caption_mismatch",
+                "version_mismatch",
+                "needs_review",
+                "not_checked",
+                "confirmed_not_provided"
+              ]
+            },
+            "scope": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "status": {
+                      "enum": [
+                        "complete",
+                        "partial",
+                        "confirmed_not_provided"
+                      ]
+                    },
+                    "locator": {
+                      "type": "string"
+                    },
+                    "evidence_url": {
+                      "type": "string"
+                    },
+                    "reason": {
+                      "anyOf": [
+                        {
+                          "type": "string"
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    }
+                  },
+                  "required": [
+                    "status",
+                    "locator",
+                    "evidence_url"
+                  ],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "expected_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "matched_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "verified_asset_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "missing_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "extra_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "ambiguous_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "caption_mismatch_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "version_mismatch_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "rights_unknown_count": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "status",
+            "scope",
+            "expected_count",
+            "matched_count",
+            "verified_asset_count",
+            "missing_count",
+            "extra_count",
+            "ambiguous_count",
+            "caption_mismatch_count",
+            "version_mismatch_count",
+            "rights_unknown_count"
+          ],
+          "additionalProperties": false
+        },
+        "main": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "enum": [
+                "matched",
+                "missing_record",
+                "missing_asset",
+                "ambiguous",
+                "extra_record",
+                "caption_mismatch",
+                "version_mismatch",
+                "needs_review",
+                "not_checked",
+                "confirmed_not_provided"
+              ]
+            },
+            "scope": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "status": {
+                      "enum": [
+                        "complete",
+                        "partial",
+                        "confirmed_not_provided"
+                      ]
+                    },
+                    "locator": {
+                      "type": "string"
+                    },
+                    "evidence_url": {
+                      "type": "string"
+                    },
+                    "reason": {
+                      "anyOf": [
+                        {
+                          "type": "string"
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    }
+                  },
+                  "required": [
+                    "status",
+                    "locator",
+                    "evidence_url"
+                  ],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "expected_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "matched_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "verified_asset_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "missing_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "extra_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "ambiguous_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "caption_mismatch_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "version_mismatch_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "rights_unknown_count": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "status",
+            "scope",
+            "expected_count",
+            "matched_count",
+            "verified_asset_count",
+            "missing_count",
+            "extra_count",
+            "ambiguous_count",
+            "caption_mismatch_count",
+            "version_mismatch_count",
+            "rights_unknown_count"
+          ],
+          "additionalProperties": false
+        },
+        "extended_data": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "enum": [
+                "matched",
+                "missing_record",
+                "missing_asset",
+                "ambiguous",
+                "extra_record",
+                "caption_mismatch",
+                "version_mismatch",
+                "needs_review",
+                "not_checked",
+                "confirmed_not_provided"
+              ]
+            },
+            "scope": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "status": {
+                      "enum": [
+                        "complete",
+                        "partial",
+                        "confirmed_not_provided"
+                      ]
+                    },
+                    "locator": {
+                      "type": "string"
+                    },
+                    "evidence_url": {
+                      "type": "string"
+                    },
+                    "reason": {
+                      "anyOf": [
+                        {
+                          "type": "string"
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    }
+                  },
+                  "required": [
+                    "status",
+                    "locator",
+                    "evidence_url"
+                  ],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "expected_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "matched_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "verified_asset_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "missing_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "extra_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "ambiguous_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "caption_mismatch_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "version_mismatch_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "rights_unknown_count": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "status",
+            "scope",
+            "expected_count",
+            "matched_count",
+            "verified_asset_count",
+            "missing_count",
+            "extra_count",
+            "ambiguous_count",
+            "caption_mismatch_count",
+            "version_mismatch_count",
+            "rights_unknown_count"
+          ],
+          "additionalProperties": false
+        },
+        "supplementary": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "enum": [
+                "matched",
+                "missing_record",
+                "missing_asset",
+                "ambiguous",
+                "extra_record",
+                "caption_mismatch",
+                "version_mismatch",
+                "needs_review",
+                "not_checked",
+                "confirmed_not_provided"
+              ]
+            },
+            "scope": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "status": {
+                      "enum": [
+                        "complete",
+                        "partial",
+                        "confirmed_not_provided"
+                      ]
+                    },
+                    "locator": {
+                      "type": "string"
+                    },
+                    "evidence_url": {
+                      "type": "string"
+                    },
+                    "reason": {
+                      "anyOf": [
+                        {
+                          "type": "string"
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    }
+                  },
+                  "required": [
+                    "status",
+                    "locator",
+                    "evidence_url"
+                  ],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "expected_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "matched_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "verified_asset_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "missing_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "extra_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "ambiguous_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "caption_mismatch_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "version_mismatch_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "rights_unknown_count": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "status",
+            "scope",
+            "expected_count",
+            "matched_count",
+            "verified_asset_count",
+            "missing_count",
+            "extra_count",
+            "ambiguous_count",
+            "caption_mismatch_count",
+            "version_mismatch_count",
+            "rights_unknown_count"
+          ],
+          "additionalProperties": false
+        },
+        "unclassified": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "enum": [
+                "matched",
+                "missing_record",
+                "missing_asset",
+                "ambiguous",
+                "extra_record",
+                "caption_mismatch",
+                "version_mismatch",
+                "needs_review",
+                "not_checked",
+                "confirmed_not_provided"
+              ]
+            },
+            "scope": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "status": {
+                      "enum": [
+                        "complete",
+                        "partial",
+                        "confirmed_not_provided"
+                      ]
+                    },
+                    "locator": {
+                      "type": "string"
+                    },
+                    "evidence_url": {
+                      "type": "string"
+                    },
+                    "reason": {
+                      "anyOf": [
+                        {
+                          "type": "string"
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    }
+                  },
+                  "required": [
+                    "status",
+                    "locator",
+                    "evidence_url"
+                  ],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "expected_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "matched_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "verified_asset_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "missing_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "extra_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "ambiguous_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "caption_mismatch_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "version_mismatch_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "rights_unknown_count": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "status",
+            "scope",
+            "expected_count",
+            "matched_count",
+            "verified_asset_count",
+            "missing_count",
+            "extra_count",
+            "ambiguous_count",
+            "caption_mismatch_count",
+            "version_mismatch_count",
+            "rights_unknown_count"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "graphical_abstract",
+        "toc_graphic",
+        "visual_abstract",
+        "main",
+        "extended_data",
+        "supplementary",
+        "unclassified"
+      ],
+      "additionalProperties": false
+    },
+    "rows": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "category": {
+            "enum": [
+              "graphical_abstract",
+              "toc_graphic",
+              "visual_abstract",
+              "main",
+              "extended_data",
+              "supplementary",
+              "unclassified"
+            ]
+          },
+          "status": {
+            "enum": [
+              "matched",
+              "missing_record",
+              "missing_asset",
+              "ambiguous",
+              "extra_record",
+              "caption_mismatch",
+              "version_mismatch",
+              "needs_review",
+              "not_checked"
+            ]
+          },
+          "expected": {
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "expected_id": {
+                    "type": "string"
+                  },
+                  "category": {
+                    "enum": [
+                      "graphical_abstract",
+                      "toc_graphic",
+                      "visual_abstract",
+                      "main",
+                      "extended_data",
+                      "supplementary",
+                      "unclassified"
+                    ]
+                  },
+                  "label": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "locator": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "evidence_url": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "caption": {
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "source_figure_id": {
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "source_locator": {
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "group_id": {
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "panel_id": {
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "attachment_id": {
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "expected_id",
+                  "category",
+                  "label",
+                  "locator",
+                  "evidence_url"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "discovered": {
+            "type": "array",
+            "items": {
+              "$ref": "figure_record.schema.json"
+            }
+          },
+          "matched_identity": {
+            "type": "boolean"
+          },
+          "rights_unknown": {
+            "type": "boolean"
+          },
+          "assets": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "asset_id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "file_path": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "status": {
+                  "enum": [
+                    "unavailable",
+                    "invalid_path",
+                    "missing_file",
+                    "missing_hash",
+                    "hash_mismatch",
+                    "size_mismatch",
+                    "unreadable_file",
+                    "verified",
+                    "version_mismatch"
+                  ]
+                },
+                "actual_sha256": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "pattern": "^[A-Fa-f0-9]{64}$"
+                },
+                "expected_sha256": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "pattern": "^[A-Fa-f0-9]{64}$"
+                },
+                "source_version_id": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "source_doi": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "edition": {
+                  "enum": [
+                    "web_only",
+                    "print_only",
+                    "unspecified"
+                  ]
+                },
+                "source_url": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "acquisition_method": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              },
+              "required": [
+                "asset_id",
+                "file_path",
+                "status"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "issues": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "matched",
+                "missing_record",
+                "missing_asset",
+                "ambiguous",
+                "extra_record",
+                "caption_mismatch",
+                "version_mismatch",
+                "needs_review",
+                "not_checked"
+              ]
+            }
+          }
+        },
+        "required": [
+          "category",
+          "status",
+          "expected",
+          "discovered",
+          "matched_identity",
+          "rights_unknown",
+          "assets",
+          "issues"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "enum": [
+            "publisher_figure_index",
+            "publisher_page",
+            "publisher_pdf"
+          ]
+        },
+        "url": {
+          "type": "string",
+          "minLength": 1
+        },
+        "checked_on": {
+          "type": "string",
+          "minLength": 1
+        },
+        "expected_revision": {
+          "$ref": "article_revision.schema.json"
+        },
+        "observed_revision": {
+          "$ref": "article_revision.schema.json"
+        }
+      },
+      "required": [
+        "kind",
+        "url",
+        "checked_on",
+        "expected_revision",
+        "observed_revision"
+      ],
+      "additionalProperties": true
+    },
+    "schema_version": {
+      "const": "0.4.0"
+    }
+  },
+  "required": [
+    "doi",
+    "revision_id",
+    "observed_revision_id",
+    "status",
+    "counts",
+    "categories",
+    "rows",
+    "source",
+    "schema_version"
+  ],
+  "additionalProperties": false
+}

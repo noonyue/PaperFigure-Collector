@@ -1,0 +1,9 @@
+# Remote model is opt-in. Configure the actual endpoint, model and pinned version.
+translation:
+  provider: openai_compatible
+  base_url: https://YOUR_TRANSLATION_SERVICE/v1
+  model: YOUR_MODEL
+  model_version: PINNED_MODEL_VERSION
+  api_key_env: PFC_TRANSLATION_API_KEY
+  timeout: 45
+cache_path: ../runs/.translation-cache.sqlite

@@ -1,0 +1,8 @@
+# Local Ollama or another OpenAI-compatible server. Pin the actual installed model.
+translation:
+  provider: openai_compatible
+  base_url: http://localhost:11434/v1
+  model: YOUR_INSTALLED_MODEL
+  model_version: PINNED_MODEL_DIGEST_OR_VERSION
+  timeout: 45
+cache_path: ../runs/.translation-cache.sqlite
